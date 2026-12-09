@@ -143,3 +143,5 @@ Gladys never starts the heat pump again by itself.
 - Register 30005 ("Fehlerfrei") is read but not shown: Weishaupt and `weishaupt_modbus` disagree on
   its format; the fault comes from register 33102.
 - Two Modbus clients at once (Home Assistant and Gladys) may not be accepted by the heat pump.
+
+Weishaupt and its logo are trademarks of Max Weishaupt SE. This integration is unofficial and is not affiliated with, endorsed or sponsored by Max Weishaupt SE.

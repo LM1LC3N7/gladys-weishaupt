@@ -57,3 +57,5 @@ weishaupt.de), cross-checked with [weishaupt_modbus](https://github.com/OStrama/
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+Weishaupt and its logo are trademarks of Max Weishaupt SE. This integration is unofficial and is not affiliated with, endorsed or sponsored by Max Weishaupt SE.

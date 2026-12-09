@@ -149,3 +149,5 @@ Gladys ne relance jamais la pompe d’elle-même.
 - Le registre 30005 (« Fehlerfrei ») est lu mais pas affiché : Weishaupt et `weishaupt_modbus` ne
   lui donnent pas le même format ; le défaut vient du registre 33102.
 - Deux clients Modbus à la fois (Home Assistant et Gladys) peuvent ne pas être acceptés par la pompe.
+
+Weishaupt et son logo sont des marques de Max Weishaupt SE. Cette intégration est non officielle, sans lien avec Max Weishaupt SE ni approuvée par Max Weishaupt SE.

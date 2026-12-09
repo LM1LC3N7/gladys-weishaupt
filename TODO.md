@@ -70,6 +70,7 @@ to date at the end of every milestone.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: official logo taken from the header of https://www.weishaupt.de (logo.svg); /impressum and /datenschutz have no logo or brand rule; holder Max Weishaupt SE read in the impressum; trademark notice added.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and `docker_image` (`ghcr.io/lm1lc3n7/gladys-weishaupt:0.1.0`). The
   manifest test checks the semver shape and that the four agree, never a
